@@ -32,11 +32,11 @@ interested in what hides underneath the surface.
 **`// live signal`**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14](https://github.com/k1ubi/proxy_router/pull/14) in [k1ubi/proxy_router](https://github.com/k1ubi/proxy_router)
-2. 💪 Opened PR [#14](https://github.com/k1ubi/proxy_router/pull/14) in [k1ubi/proxy_router](https://github.com/k1ubi/proxy_router)
-3. 🎉 Merged PR [#13](https://github.com/k1ubi/proxy_router/pull/13) in [k1ubi/proxy_router](https://github.com/k1ubi/proxy_router)
-4. ℹ️ Assigned PR [#13](https://github.com/k1ubi/proxy_router/pull/13) in [k1ubi/proxy_router](https://github.com/k1ubi/proxy_router)
-5. 💪 Opened PR [#13](https://github.com/k1ubi/proxy_router/pull/13) in [k1ubi/proxy_router](https://github.com/k1ubi/proxy_router)
+1. 🗣 Commented on [#6](https://github.com/AeonDave/malskill/pull/6#issuecomment-7377085887) in [AeonDave/malskill](https://github.com/AeonDave/malskill)
+2. 💪 Opened PR [#10](https://github.com/AeonDave/malskill/pull/10) in [AeonDave/malskill](https://github.com/AeonDave/malskill)
+3. 💪 Opened PR [#9](https://github.com/AeonDave/malskill/pull/9) in [AeonDave/malskill](https://github.com/AeonDave/malskill)
+4. 💪 Opened PR [#8](https://github.com/AeonDave/malskill/pull/8) in [AeonDave/malskill](https://github.com/AeonDave/malskill)
+5. 💪 Opened PR [#7](https://github.com/AeonDave/malskill/pull/7) in [AeonDave/malskill](https://github.com/AeonDave/malskill)
 <!--END_SECTION:activity-->
 
 <details>
